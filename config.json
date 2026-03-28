@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "stitch": {
+      "url": "http://localhost:3000/stitch"
+    }
+  }
+}
